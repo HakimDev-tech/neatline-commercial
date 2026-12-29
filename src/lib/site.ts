@@ -1,4 +1,4 @@
-export const SITE_URL = "https://hakimdev-tech.github.io/neatline-commercial";
+export const SITE_URL = "https://neatline-commercial-abdelhakimkoumad-5510s-projects.vercel.app";
 export const SITE_HOSTNAME = new URL(SITE_URL).hostname;
 export const SITE_NAME = "Neatline Commercial";
 export const SITE_TAGLINE = "Structured commercial cleaning for modern workplaces.";
