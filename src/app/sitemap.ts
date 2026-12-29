@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { buildCanonicalUrl } from "@/lib/site";
 
+export const dynamic = "force-static";
+
 const routes = [
   "/",
   "/services",

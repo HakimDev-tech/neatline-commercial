@@ -1,4 +1,4 @@
-export const SITE_URL = "https://neatline-commercial.vercel.app";
+export const SITE_URL = "https://hakimdev-tech.github.io/neatline-commercial";
 export const SITE_HOSTNAME = new URL(SITE_URL).hostname;
 export const SITE_NAME = "Neatline Commercial";
 export const SITE_TAGLINE = "Structured commercial cleaning for modern workplaces.";
@@ -7,7 +7,9 @@ export const SITE_DESCRIPTION =
 
 export function buildCanonicalUrl(path = "/"): string {
   const normalized = path.startsWith("/") ? path : `/${path}`;
-  return new URL(normalized, SITE_URL).toString();
+  return new URL(
+    `${SITE_URL}${normalized === "/" ? "/" : normalized}`
+  ).toString();
 }
 
 export function serializeJsonLd(data: unknown): string {

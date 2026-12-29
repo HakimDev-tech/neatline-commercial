@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { SITE_NAME, SITE_TAGLINE } from "@/lib/site";
 
-export const runtime = "edge";
+export const dynamic = "force-static";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -59,12 +59,7 @@ export default function OpenGraphImage() {
           </div>
         </div>
 
-        <div
-          style={{
-            display: "flex",
-            gap: "12px",
-          }}
-        >
+        <div style={{ display: "flex", gap: "12px" }}>
           <div style={{ width: "160px", height: "10px", borderRadius: "999px", background: "#10B981" }} />
           <div style={{ width: "90px", height: "10px", borderRadius: "999px", background: "#0EA5E9" }} />
         </div>
