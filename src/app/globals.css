@@ -90,7 +90,7 @@ p {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(255, 255, 255, 0.92);
+  background: rgba(255, 255, 255, 0.94);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--line);
 }
@@ -101,6 +101,12 @@ p {
   justify-content: space-between;
   gap: 1.25rem;
   min-height: 74px;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
 }
 
 .brand {
@@ -141,6 +147,47 @@ p {
 .nav-links a[aria-current="page"] {
   color: var(--ink);
   font-weight: 500;
+}
+
+.menu-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.menu-toggle:hover {
+  border-color: var(--emerald);
+}
+
+.mobile-nav {
+  border-top: 1px solid var(--line);
+  background: #fff;
+  padding: 1rem 0 1.25rem;
+}
+
+.mobile-nav-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.mobile-nav-link {
+  padding: 0.65rem 0.25rem;
+  border-bottom: 1px solid var(--surface);
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.mobile-nav-link:hover {
+  color: var(--emerald-dark);
 }
 
 /* Buttons */
@@ -553,8 +600,13 @@ p {
     grid-template-columns: 1fr;
   }
 
-  .nav-links {
+  .nav-links,
+  .desktop-cta {
     display: none;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
   }
 
   .form-grid {
